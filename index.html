@@ -1,0 +1,747 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Karukuri Keerthana, a third-year B.Tech Computer Science and Engineering (Data Science) student at Vaagdevi College of Engineering.">
+  <meta name="author" content="Karukuri Keerthana">
+  <title>Karukuri Keerthana | Aspiring Software Developer</title>
+
+  <!-- Google Fonts: Poppins for headings, Inter for body text -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Custom stylesheet -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- If JavaScript is turned off, show all content normally -->
+  <noscript>
+    <style>
+      .reveal { opacity: 1; transform: none; }
+    </style>
+  </noscript>
+</head>
+
+<body>
+  <!-- Skip link for keyboard users -->
+  <a class="skip-link" href="#home">Skip to content</a>
+
+  <!-- ============================================================
+       NAVIGATION BAR
+       White sticky navigation with a working mobile menu.
+  ============================================================= -->
+  <header class="site-header" id="siteHeader">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="logo" href="#home" aria-label="Keerthana - home"><img src="images/keerthana.png" alt="" class="navbar-profile-logo"><span>KEERTHANA<span class="logo-dot">.</span></span></a>
+
+      <!-- Hamburger button (shown only on smaller screens) -->
+      <button
+        class="menu-button"
+        id="menuButton"
+        type="button"
+        aria-label="Open menu"
+        aria-expanded="false"
+        aria-controls="navLinks"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <!-- Navigation links -->
+      <ul class="nav-links" id="navLinks">
+        <li><a class="nav-link active" href="#home" aria-current="page">Home</a></li>
+        <li><a class="nav-link" href="#about">About</a></li>
+        <li><a class="nav-link" href="#education">Education</a></li>
+        <li><a class="nav-link" href="#skills">Skills</a></li>
+        <li><a class="nav-link" href="#certifications">Certifications</a></li>
+        <li><a class="nav-link" href="#projects">Projects</a></li>
+        <li><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ============================================================
+         HERO / HOME
+         Two-column introduction with an initials profile visual.
+    ============================================================= -->
+    <section class="hero" id="home">
+      <span class="hero-glow hero-glow-one" aria-hidden="true"></span>
+      <span class="hero-glow hero-glow-two" aria-hidden="true"></span>
+
+      <div class="container hero-layout">
+        <!-- Left side: introduction -->
+        <div class="hero-content">
+          <p class="eyebrow"><span class="eyebrow-dot"></span>HELLO, I'M</p>
+
+          <h1>
+            <span class="name-first">Karukuri</span>
+            <span class="name-last">Keerthana</span>
+          </h1>
+
+          <p class="hero-role">Aspiring Software Developer</p>
+
+          <p class="hero-text">
+            I am a third-year B.Tech Computer Science and Engineering (Data Science)
+            student at Vaagdevi College of Engineering. I enjoy programming, exploring
+            modern technologies and developing my technical skills through practical projects.
+          </p>
+
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects">
+              Explore My Projects
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14"></path>
+                <path d="m13 6 6 6-6 6"></path>
+              </svg>
+            </a>
+            <a class="button button-outline" href="#contact">Contact Me</a>
+          </div>
+
+          <!-- Social links -->
+          <div class="hero-socials">
+            <span class="social-label">Find me on</span>
+            <div class="social-row">
+              <a class="social-button" href="https://github.com/keerthanakarukuri-14" target="_blank" rel="noopener noreferrer">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 2C6.48 2 2 6.58 2 12.26c0 4.54 2.87 8.39 6.84 9.75.5.1.68-.22.68-.49 0-.24-.01-1.04-.01-1.89-2.78.62-3.37-1.21-3.37-1.21-.45-1.18-1.11-1.5-1.11-1.5-.91-.64.07-.63.07-.63 1 .07 1.53 1.06 1.53 1.06.89 1.56 2.34 1.11 2.91.85.09-.66.35-1.11.63-1.37-2.22-.26-4.56-1.14-4.56-5.07 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.71 0 0 .84-.27 2.75 1.05A9.38 9.38 0 0 1 12 6.84c.85 0 1.71.12 2.51.35 1.91-1.32 2.75-1.05 2.75-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.63 1.03 2.75 0 3.94-2.34 4.8-4.57 5.06.36.32.68.94.68 1.9 0 1.37-.01 2.47-.01 2.81 0 .27.18.6.69.49A10.02 10.02 0 0 0 22 12.26C22 6.58 17.52 2 12 2Z"></path>
+                </svg>
+                GitHub
+              </a>
+              <a class="social-button" href="https://www.linkedin.com/in/karukuri-keerthana-5b18a132b/" target="_blank" rel="noopener noreferrer">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M4.98 3.5A2.5 2.5 0 1 0 4.98 8.5a2.5 2.5 0 0 0 0-5ZM3 9.5h4V21H3V9.5Zm6.5 0h3.8v1.57h.05c.53-.95 1.83-1.95 3.77-1.95 4.03 0 4.78 2.5 4.78 5.75V21h-4v-5.3c0-1.26-.02-2.88-1.9-2.88-1.9 0-2.19 1.37-2.19 2.79V21h-4V9.5Z"></path>
+                </svg>
+                LinkedIn
+              </a>
+              <a class="social-button" href="https://wa.me/917995653874?text=Hello%20Keerthana%21%20I%20visited%20your%20portfolio%20and%20would%20like%20to%20connect%20with%20you." target="_blank" rel="noopener noreferrer">
+                <svg viewBox="0 0 448 512" fill="currentColor" aria-hidden="true">
+                  <path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"></path>
+                </svg>
+                WhatsApp
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right side: decorative initials profile visual -->
+        <div class="hero-visual" aria-hidden="true">
+          <div class="portrait-stage">
+            <div class="portrait-blob"></div>
+            <div class="portrait-ring ring-one"></div>
+            <div class="portrait-ring ring-two"></div>
+
+            <div class="portrait-card">
+              <!-- Replace this K with a real photo later if one becomes available. -->
+              <img src="images/keerthana.png" alt="Karukuri Keerthana" class="portrait-mark portrait-photo">
+              <span class="portrait-name">Karukuri Keerthana</span>
+              <span class="portrait-caption">B.Tech CSE &middot; Data Science</span>
+            </div>
+
+            <div class="floating-badge badge-skills"><span class="badge-dot"></span>Java &amp; Python</div>
+            <div class="floating-badge badge-analytics"><span class="badge-dot"></span>Data Analytics</div>
+            <div class="floating-badge badge-cgpa"><span>CGPA</span><strong>7.84</strong></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Quick facts strip -->
+      <div class="container hero-facts reveal">
+        <div class="fact-item">
+          <span>Current CGPA</span>
+          <strong>7.84</strong>
+        </div>
+        <div class="fact-item">
+          <span>Academic Period</span>
+          <strong>2024 &ndash; 2028</strong>
+        </div>
+        <div class="fact-item">
+          <span>Current Year</span>
+          <strong>3rd Year</strong>
+        </div>
+        <div class="fact-item">
+          <span>Location</span>
+          <strong>Warangal, Telangana</strong>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         ABOUT ME
+    ============================================================= -->
+    <section class="section section-light" id="about">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-label"><span aria-hidden="true">01</span>About Me</p>
+          <h2>A closer look at <span class="accent">who I am</span>.</h2>
+          <p class="section-subtitle">
+            A short introduction to my background, interests and the direction I want to grow in.
+          </p>
+        </div>
+
+        <div class="about-layout">
+          <div class="about-content reveal">
+            <p class="about-lead">
+              I am Karukuri Keerthana, currently pursuing my third year of B.Tech in
+              Computer Science and Engineering (Data Science) at Vaagdevi College of Engineering.
+            </p>
+            <p>
+              I have a strong interest in <span class="accent">programming, software development
+              and data analytics</span>. I have working knowledge of Java, Python, HTML, CSS
+              and JavaScript.
+            </p>
+            <p>
+              I enjoy learning new technologies, working with others and improving my
+              problem-solving abilities through <span class="accent">practical projects</span>.
+            </p>
+
+            <div class="focus-area">
+              <p class="mini-label">Focus areas</p>
+              <div class="tag-row">
+                <span class="tag">Software Development</span>
+                <span class="tag">Programming</span>
+                <span class="tag">Data Analytics</span>
+                <span class="tag">Technology</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Student information card -->
+          <aside class="info-card reveal">
+            <div class="info-card-header">
+              <img src="images/keerthana.png" alt="Karukuri Keerthana" class="info-monogram info-profile-photo">
+              <div>
+                <h3>Karukuri Keerthana</h3>
+                <p>Student Profile</p>
+              </div>
+            </div>
+
+            <dl class="info-list">
+              <div class="info-row">
+                <dt>Degree</dt>
+                <dd>B.Tech CSE (Data Science)</dd>
+              </div>
+              <div class="info-row">
+                <dt>College</dt>
+                <dd>Vaagdevi College of Engineering</dd>
+              </div>
+              <div class="info-row">
+                <dt>Current Year</dt>
+                <dd>3rd Year</dd>
+              </div>
+              <div class="info-row">
+                <dt>CGPA</dt>
+                <dd>7.84</dd>
+              </div>
+              <div class="info-row">
+                <dt>Location</dt>
+                <dd>Warangal, Telangana</dd>
+              </div>
+              <div class="info-row">
+                <dt>Languages</dt>
+                <dd>English, Telugu</dd>
+              </div>
+            </dl>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         EDUCATION
+    ============================================================= -->
+    <section class="section" id="education">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-label"><span aria-hidden="true">02</span>Education</p>
+          <h2>My academic <span class="accent">journey</span>.</h2>
+          <p class="section-subtitle">
+            The milestones that shaped my learning, from school to my current degree.
+          </p>
+        </div>
+
+        <div class="education-list">
+          <!-- B.Tech -->
+          <div class="education-item reveal">
+            <div class="edu-period">2024 &ndash; 2028</div>
+            <div class="edu-track" aria-hidden="true"><span class="edu-dot"></span></div>
+            <article class="edu-card">
+              <div class="edu-card-top">
+                <span class="edu-badge">B.Tech</span>
+                <span class="edu-score">CGPA 7.84</span>
+              </div>
+              <h3>Computer Science and Engineering (Data Science)</h3>
+              <p class="edu-school">Vaagdevi College of Engineering</p>
+              <p class="edu-note">Currently pursuing 3rd Year</p>
+            </article>
+          </div>
+
+          <!-- Intermediate -->
+          <div class="education-item reveal">
+            <div class="edu-period">2022 &ndash; 2024</div>
+            <div class="edu-track" aria-hidden="true"><span class="edu-dot"></span></div>
+            <article class="edu-card">
+              <div class="edu-card-top">
+                <span class="edu-badge">Intermediate</span>
+                <span class="edu-score">87.8%</span>
+              </div>
+              <h3>Intermediate</h3>
+              <p class="edu-school">SR Junior College</p>
+            </article>
+          </div>
+
+          <!-- SSC -->
+          <div class="education-item reveal">
+            <div class="edu-period">2022</div>
+            <div class="edu-track" aria-hidden="true"><span class="edu-dot"></span></div>
+            <article class="edu-card">
+              <div class="edu-card-top">
+                <span class="edu-badge">SSC</span>
+                <span class="edu-score">8.3 / 10</span>
+              </div>
+              <h3>Secondary School Certificate</h3>
+              <p class="edu-school">Teja International High School</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         TECHNICAL SKILLS
+    ============================================================= -->
+    <section class="section section-light" id="skills">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-label"><span aria-hidden="true">03</span>Skills</p>
+          <h2>Skills I am <span class="accent">building</span>.</h2>
+          <p class="section-subtitle">
+            The technical tools and professional strengths I am developing through coursework and practice.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Skill card 1 -->
+          <article class="skill-card reveal">
+            <div class="skill-card-top">
+              <span class="skill-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="m8 9-4 3 4 3"></path>
+                  <path d="m16 9 4 3-4 3"></path>
+                  <path d="m13 5-2 14"></path>
+                </svg>
+              </span>
+              <span class="skill-number">01</span>
+            </div>
+            <h3>Programming Languages</h3>
+            <p>Core languages I use to practise logic, problem solving and application development.</p>
+            <div class="skill-tags">
+              <span class="skill-tag">Java</span>
+              <span class="skill-tag">Python</span>
+            </div>
+          </article>
+
+          <!-- Skill card 2 -->
+          <article class="skill-card reveal">
+            <div class="skill-card-top">
+              <span class="skill-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="3" y="3" width="18" height="18" rx="3"></rect>
+                  <path d="M3 9h18"></path>
+                  <path d="M9 21V9"></path>
+                </svg>
+              </span>
+              <span class="skill-number">02</span>
+            </div>
+            <h3>Web Development</h3>
+            <p>Building simple, responsive web pages with clean structure and interaction.</p>
+            <div class="skill-tags">
+              <span class="skill-tag">HTML</span>
+              <span class="skill-tag">CSS</span>
+              <span class="skill-tag">JavaScript</span>
+            </div>
+          </article>
+
+          <!-- Skill card 3 -->
+          <article class="skill-card reveal">
+            <div class="skill-card-top">
+              <span class="skill-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M4 20V10"></path>
+                  <path d="M10 20V4"></path>
+                  <path d="M16 20v-7"></path>
+                  <path d="M22 20H2"></path>
+                </svg>
+              </span>
+              <span class="skill-number">03</span>
+            </div>
+            <h3>Data Analytics</h3>
+            <p>Exploring data, creating dashboards and understanding insights from information.</p>
+            <div class="skill-tags">
+              <span class="skill-tag">Data Analytics</span>
+              <span class="skill-tag">Power BI</span>
+            </div>
+          </article>
+
+          <!-- Skill card 4 -->
+          <article class="skill-card reveal">
+            <div class="skill-card-top">
+              <span class="skill-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                  <circle cx="9" cy="7" r="4"></circle>
+                  <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                  <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                </svg>
+              </span>
+              <span class="skill-number">04</span>
+            </div>
+            <h3>Professional Skills</h3>
+            <p>The habits and people skills I bring to every team and project.</p>
+            <div class="skill-tags">
+              <span class="skill-tag">Leadership</span>
+              <span class="skill-tag">Communication</span>
+              <span class="skill-tag">Teamwork</span>
+              <span class="skill-tag">Problem Solving</span>
+              <span class="skill-tag">Analytical Thinking</span>
+              <span class="skill-tag">Adaptability</span>
+              <span class="skill-tag">Time Management</span>
+              <span class="skill-tag">Willingness to Learn</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         CERTIFICATIONS AND INTERNSHIP
+    ============================================================= -->
+    <section class="section" id="certifications">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-label"><span aria-hidden="true">04</span>Certifications</p>
+          <h2>Certifications &amp; <span class="accent">experience</span>.</h2>
+          <p class="section-subtitle">
+            Courses, workshops and an internship that supported my learning journey.
+          </p>
+        </div>
+
+        <div class="credentials-grid">
+          <!-- Certifications -->
+          <article class="cert-card reveal">
+            <p class="card-label">Certifications</p>
+            <h3>Courses &amp; workshops</h3>
+
+            <ul class="cert-list">
+              <li class="cert-item">
+                <span class="cert-check">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M20 6 9 17l-5-5"></path>
+                  </svg>
+                </span>
+                Introduction to Data Science
+              </li>
+              <li class="cert-item">
+                <span class="cert-check">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M20 6 9 17l-5-5"></path>
+                  </svg>
+                </span>
+                Python Essentials &ndash; Cisco Networking
+              </li>
+              <li class="cert-item">
+                <span class="cert-check">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M20 6 9 17l-5-5"></path>
+                  </svg>
+                </span>
+                Introduction to Data Analytics
+              </li>
+              <li class="cert-item">
+                <span class="cert-check">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M20 6 9 17l-5-5"></path>
+                  </svg>
+                </span>
+                Mahindra Pride Classroom Workshop
+              </li>
+            </ul>
+          </article>
+
+          <!-- Internship -->
+          <article class="internship-card reveal">
+            <div class="internship-head">
+              <span class="internship-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="2" y="7" width="20" height="14" rx="3"></rect>
+                  <path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"></path>
+                  <path d="M2 13h20"></path>
+                </svg>
+              </span>
+              <div>
+                <p class="card-label">Internship</p>
+                <span class="internship-duration">August 8 &ndash; October 10, 2026</span>
+              </div>
+            </div>
+
+            <h3>Data Analytics with Python and Power BI</h3>
+            <p class="internship-org">Manac Infotech Pvt. Limited</p>
+            <p class="internship-text">
+              Completed an internship focused on Data Analytics using Python and Power BI.
+              Gained exposure to data analytics concepts, data visualization and practical
+              applications of Python for analytics.
+            </p>
+
+            <div class="skill-tags">
+              <span class="skill-tag">Python</span>
+              <span class="skill-tag">Power BI</span>
+              <span class="skill-tag">Data Analytics</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         PROJECTS
+    ============================================================= -->
+    <section class="section section-light" id="projects">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-label"><span aria-hidden="true">05</span>Projects</p>
+          <h2>Turning learning into <span class="accent">practice</span>.</h2>
+          <p class="section-subtitle">
+            A practical project where I applied the frontend skills I am learning.
+          </p>
+        </div>
+
+        <article class="project-card reveal">
+          <!-- Project details -->
+          <div class="project-content">
+            <p class="project-label">Featured Project</p>
+            <h3>RTRP &ndash; Movie Recommendation System</h3>
+            <p class="project-text">
+              Worked on a Movie Recommendation System as part of the RTRP project using
+              HTML, CSS and JavaScript. Applied frontend development concepts to build
+              project components and gained practical experience in developing a small
+              web application.
+            </p>
+
+            <p class="mini-label">What I practised</p>
+            <ul class="project-points">
+              <li>Building project components with HTML, CSS and JavaScript.</li>
+              <li>Applying frontend development concepts in a practical setting.</li>
+              <li>Developing a small web application from idea to implementation.</li>
+            </ul>
+
+            <p class="mini-label">Technologies used</p>
+            <div class="tag-row">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">JavaScript</span>
+            </div>
+
+            <!--
+              PLACEHOLDER:
+              When a real screenshot, GitHub repository or deployment link is available,
+              add it inside this card. For example:
+
+              <img class="project-image" src="project-screenshot.png" alt="RTRP project screenshot">
+
+              or
+
+              <a class="button button-primary" href="YOUR-REAL-LINK-HERE">View Project</a>
+
+              Do not add a link until a real one exists.
+            -->
+          </div>
+
+          <!-- Cinematic movie project cover -->
+          <div class="project-visual movie-project-visual" aria-hidden="true">
+            <div class="movie-poster">
+              <div class="movie-poster-content">
+                <span class="movie-poster-label">FEATURED PROJECT</span>
+                <span class="movie-poster-title">MOVIE<br>DISCOVERY</span>
+                <span class="movie-poster-subtitle">RTRP · RECOMMENDATION SYSTEM</span>
+                <span class="movie-poster-play">▶</span>
+                <span class="movie-poster-footer">A FRONTEND DEVELOPMENT PROJECT</span>
+              </div>
+            </div>
+            <span class="project-number">01</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         CONTACT
+    ============================================================= -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-heading section-heading-center reveal">
+          <p class="section-label"><span aria-hidden="true">06</span>Contact</p>
+          <h2>Let's <span class="accent">connect</span>.</h2>
+          <p class="section-subtitle">
+            Have an opportunity, idea or project to discuss? Feel free to connect with me.
+          </p>
+        </div>
+
+        <div class="contact-layout">
+          <!-- Contact details -->
+          <div class="contact-details reveal">
+            <a class="contact-card" href="mailto:keerthanakarukuri@gmail.com">
+              <span class="contact-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="2" y="4" width="20" height="16" rx="3"></rect>
+                  <path d="m3 6 9 7 9-7"></path>
+                </svg>
+              </span>
+              <span class="contact-details-text">
+                <span class="contact-label">Email</span>
+                <span class="contact-value">keerthanakarukuri@gmail.com</span>
+              </span>
+            </a>
+
+            <a class="contact-card" href="tel:+917995653874">
+              <span class="contact-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.69 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.33 1.85.56 2.81.69A2 2 0 0 1 22 16.92Z"></path>
+                </svg>
+              </span>
+              <span class="contact-details-text">
+                <span class="contact-label">Phone</span>
+                <span class="contact-value">7995653874</span>
+              </span>
+            </a>
+
+            <div class="contact-card">
+              <span class="contact-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 10c0 7-9 12-9 12S3 17 3 10a9 9 0 0 1 18 0Z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+              </span>
+              <span class="contact-details-text">
+                <span class="contact-label">Location</span>
+                <span class="contact-value">Warangal, Telangana, India</span>
+              </span>
+            </div>
+          </div>
+
+          <!-- Contact call-to-action panel -->
+          <div class="contact-panel reveal">
+            <span class="panel-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5Z"></path>
+              </svg>
+            </span>
+            <h3>Let's start a conversation.</h3>
+            <p>
+              Choose the option that works best for you. I would be glad to hear
+              about an opportunity, an idea or a project.
+            </p>
+
+            <div class="contact-actions">
+              <a class="button button-primary" href="mailto:keerthanakarukuri@gmail.com">
+                Send Email
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14"></path>
+                  <path d="m13 6 6 6-6 6"></path>
+                </svg>
+              </a>
+              <a class="button button-outline" href="https://wa.me/917995653874?text=Hello%20Keerthana%21%20I%20visited%20your%20portfolio%20and%20would%20like%20to%20connect%20with%20you." target="_blank" rel="noopener noreferrer">
+                <svg viewBox="0 0 448 512" fill="currentColor" aria-hidden="true">
+                  <path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"></path>
+                </svg>
+                WhatsApp
+              </a>
+            </div>
+
+            <div class="panel-socials">
+              <a class="panel-social-link" href="https://github.com/keerthanakarukuri-14" target="_blank" rel="noopener noreferrer">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 2C6.48 2 2 6.58 2 12.26c0 4.54 2.87 8.39 6.84 9.75.5.1.68-.22.68-.49 0-.24-.01-1.04-.01-1.89-2.78.62-3.37-1.21-3.37-1.21-.45-1.18-1.11-1.5-1.11-1.5-.91-.64.07-.63.07-.63 1 .07 1.53 1.06 1.53 1.06.89 1.56 2.34 1.11 2.91.85.09-.66.35-1.11.63-1.37-2.22-.26-4.56-1.14-4.56-5.07 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.71 0 0 .84-.27 2.75 1.05A9.38 9.38 0 0 1 12 6.84c.85 0 1.71.12 2.51.35 1.91-1.32 2.75-1.05 2.75-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.63 1.03 2.75 0 3.94-2.34 4.8-4.57 5.06.36.32.68.94.68 1.9 0 1.37-.01 2.47-.01 2.81 0 .27.18.6.69.49A10.02 10.02 0 0 0 22 12.26C22 6.58 17.52 2 12 2Z"></path>
+                </svg>
+                GitHub
+              </a>
+              <a class="panel-social-link" href="https://www.linkedin.com/in/karukuri-keerthana-5b18a132b/" target="_blank" rel="noopener noreferrer">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M4.98 3.5A2.5 2.5 0 1 0 4.98 8.5a2.5 2.5 0 0 0 0-5ZM3 9.5h4V21H3V9.5Zm6.5 0h3.8v1.57h.05c.53-.95 1.83-1.95 3.77-1.95 4.03 0 4.78 2.5 4.78 5.75V21h-4v-5.3c0-1.26-.02-2.88-1.9-2.88-1.9 0-2.19 1.37-2.19 2.79V21h-4V9.5Z"></path>
+                </svg>
+                LinkedIn
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================================================
+       FOOTER
+  ============================================================= -->
+  <footer class="site-footer">
+    <div class="container footer-top">
+      <div class="footer-brand">
+        <a class="footer-logo" href="#home">KEERTHANA<span>.</span></a>
+        <p>Designed &amp; Developed by Karukuri Keerthana</p>
+      </div>
+
+      <div class="footer-links">
+        <a class="footer-social" href="https://github.com/keerthanakarukuri-14" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 2C6.48 2 2 6.58 2 12.26c0 4.54 2.87 8.39 6.84 9.75.5.1.68-.22.68-.49 0-.24-.01-1.04-.01-1.89-2.78.62-3.37-1.21-3.37-1.21-.45-1.18-1.11-1.5-1.11-1.5-.91-.64.07-.63.07-.63 1 .07 1.53 1.06 1.53 1.06.89 1.56 2.34 1.11 2.91.85.09-.66.35-1.11.63-1.37-2.22-.26-4.56-1.14-4.56-5.07 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.71 0 0 .84-.27 2.75 1.05A9.38 9.38 0 0 1 12 6.84c.85 0 1.71.12 2.51.35 1.91-1.32 2.75-1.05 2.75-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.63 1.03 2.75 0 3.94-2.34 4.8-4.57 5.06.36.32.68.94.68 1.9 0 1.37-.01 2.47-.01 2.81 0 .27.18.6.69.49A10.02 10.02 0 0 0 22 12.26C22 6.58 17.52 2 12 2Z"></path>
+          </svg>
+        </a>
+        <a class="footer-social" href="https://www.linkedin.com/in/karukuri-keerthana-5b18a132b/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M4.98 3.5A2.5 2.5 0 1 0 4.98 8.5a2.5 2.5 0 0 0 0-5ZM3 9.5h4V21H3V9.5Zm6.5 0h3.8v1.57h.05c.53-.95 1.83-1.95 3.77-1.95 4.03 0 4.78 2.5 4.78 5.75V21h-4v-5.3c0-1.26-.02-2.88-1.9-2.88-1.9 0-2.19 1.37-2.19 2.79V21h-4V9.5Z"></path>
+          </svg>
+        </a>
+        <a class="footer-social" href="https://wa.me/917995653874?text=Hello%20Keerthana%21%20I%20visited%20your%20portfolio%20and%20would%20like%20to%20connect%20with%20you." target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+          <svg viewBox="0 0 448 512" fill="currentColor" aria-hidden="true">
+            <path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"></path>
+          </svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2026 All Rights Reserved.</p>
+      <a href="#home">Back to top</a>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp button -->
+  <a
+    class="whatsapp-float"
+    href="https://wa.me/917995653874?text=Hello%20Keerthana%21%20I%20visited%20your%20portfolio%20and%20would%20like%20to%20connect%20with%20you."
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Chat with Keerthana on WhatsApp"
+  >
+    <svg viewBox="0 0 448 512" fill="currentColor" aria-hidden="true">
+      <path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"></path>
+    </svg>
+    <span class="whatsapp-tooltip">Chat on WhatsApp</span>
+  </a>
+
+  <!-- Back-to-top button (shown by JavaScript after scrolling) -->
+  <button class="back-to-top" id="backToTop" type="button" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M12 19V5"></path>
+      <path d="m5 12 7-7 7 7"></path>
+    </svg>
+  </button>
+
+  <!-- Custom JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
+
+
+
+
+
